@@ -63,18 +63,6 @@
       <img src="assets/img/logo.png" alt="Los Álamos Cabañas &amp; Glamping" width="171" height="114">
     </a>
 
-    <ul class="nav-links">
-      <li><a class="nav-link" href="#inicio">Inicio</a></li>
-      <li><a class="nav-link" href="#cabanas">Cabañas</a></li>
-      <li><a class="nav-link" href="#glamping">Glamping &amp; Camping</a></li>
-      <li><a class="nav-link" href="#alberca">Alberca</a></li>
-      <li><a class="nav-link" href="#restaurante">Restaurante</a></li>
-      <li><a class="nav-link" href="#experiencias">Experiencias</a></li>
-      <li><a class="nav-link" href="#galeria">Galería</a></li>
-      <li><a class="nav-link" href="#ubicacion">Ubicación</a></li>
-      <li><a class="nav-link" href="#contacto">Contacto</a></li>
-    </ul>
-
     <a class="btn btn-solid nav-cta" href="tel:7351518977">Reservar ahora</a>
 
     <button class="nav-toggle" id="navOpenBtn" aria-haspopup="true" aria-expanded="false" aria-controls="navDrawer" aria-label="Abrir menú de navegación">
@@ -307,6 +295,16 @@
             <p>Espacio disponible para tu vehículo durante toda tu estancia.</p>
           </div>
         </article>
+        <!-- MOCK: sexta experiencia agregada para completar la cuadrícula 2x3; confirmar con el cliente si el asador es un servicio real del predio. -->
+        <article class="experience-card reveal" style="--stagger-i:5">
+          <div class="experience-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 10a6 6 0 0 1 12 0c0 2.5-1.5 3.8-2 5H8c-.5-1.2-2-2.5-2-5z"/><path d="M9 20h6M10 17v3M14 17v3"/></svg>
+          </div>
+          <div>
+            <h3>Asadores y día de campo</h3>
+            <p>Zona con asadores al aire libre, ideal para convivir en grupo o en familia.</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -317,35 +315,125 @@
       <div class="section-head reveal">
         <p class="kicker">Galería</p>
         <h2>Un vistazo a Los Álamos</h2>
-      </div>
-      <div class="gallery-grid">
-        <figure class="gallery-item wide tall">
-          <img src="assets/img/hero.jpg" alt="Vista panorámica del complejo de Los Álamos al atardecer, con luna llena" loading="lazy" width="1179" height="834">
-          <figcaption>Vista del complejo al atardecer</figcaption>
-        </figure>
-        <figure class="gallery-item">
-          <img src="assets/img/cabana-dia.jpg" alt="Cabaña alpina de día entre árboles" loading="lazy" width="1179" height="854">
-          <figcaption>Cabañas alpinas</figcaption>
-        </figure>
-        <figure class="gallery-item">
-          <img src="assets/img/cabana-noche.jpg" alt="Cabaña alpina iluminada de noche" loading="lazy" width="1179" height="866">
-          <figcaption>Terrazas iluminadas</figcaption>
-        </figure>
-        <figure class="gallery-item wide">
-          <img src="assets/img/area-fogata-jardines.jpg" alt="Área de fogata y jardines de Los Álamos de noche" loading="lazy" width="1179" height="937">
-          <figcaption>Fogatero y jardines</figcaption>
-        </figure>
-        <figure class="gallery-item">
-          <img src="assets/img/tabla-experiencia.jpg" alt="Tabla de quesos y fruta servida en la terraza del restaurante-bar" loading="lazy" width="979" height="1280">
-          <figcaption>Restaurante &amp; bar</figcaption>
-        </figure>
-        <figure class="gallery-item wide">
-          <img src="assets/img/familia-fogata.jpg" alt="Familia con su mascota conviviendo junto a la fogata al atardecer" loading="lazy" width="1179" height="614">
-          <figcaption>Momentos en familia</figcaption>
-        </figure>
+        <p>Desliza o usa las flechas para recorrer el complejo. Toca cualquier foto para verla en grande.</p>
       </div>
     </div>
+
+    <div class="gallery-carousel reveal">
+      <button class="carousel-arrow carousel-prev" id="galleryPrev" aria-label="Foto anterior" aria-controls="galleryTrack">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+      </button>
+
+      <ul class="carousel-track" id="galleryTrack" role="region" aria-roledescription="carrusel" aria-label="Fotos de Los Álamos">
+        <li class="carousel-slide">
+          <button class="carousel-slide-btn" data-index="0" aria-label="Ver en grande: vista panorámica del complejo al atardecer">
+            <img
+              src="assets/img/hero.jpg"
+              srcset="assets/img/hero-480w.jpg 480w, assets/img/hero-800w.jpg 800w, assets/img/hero.jpg 1179w"
+              sizes="(min-width: 1024px) 30vw, (min-width: 700px) 45vw, 82vw"
+              alt="Vista panorámica del complejo de Los Álamos al atardecer, con luna llena" loading="lazy" width="1179" height="834">
+            <span class="carousel-caption">Vista del complejo al atardecer</span>
+          </button>
+        </li>
+        <li class="carousel-slide">
+          <button class="carousel-slide-btn" data-index="1" aria-label="Ver en grande: cabaña alpina de día">
+            <img
+              src="assets/img/cabana-dia.jpg"
+              srcset="assets/img/cabana-dia-480w.jpg 480w, assets/img/cabana-dia-800w.jpg 800w, assets/img/cabana-dia.jpg 1179w"
+              sizes="(min-width: 1024px) 30vw, (min-width: 700px) 45vw, 82vw"
+              alt="Cabaña alpina de día entre árboles" loading="lazy" width="1179" height="854">
+            <span class="carousel-caption">Cabañas alpinas</span>
+          </button>
+        </li>
+        <li class="carousel-slide">
+          <button class="carousel-slide-btn" data-index="2" aria-label="Ver en grande: fachada de cabaña con terraza">
+            <img
+              src="assets/img/cabana-exterior.jpg"
+              srcset="assets/img/cabana-exterior-480w.jpg 480w, assets/img/cabana-exterior-800w.jpg 800w, assets/img/cabana-exterior.jpg 1179w"
+              sizes="(min-width: 1024px) 30vw, (min-width: 700px) 45vw, 82vw"
+              alt="Fachada de una cabaña alpina de Los Álamos con terraza y plantas" loading="lazy" width="1179" height="1503">
+            <span class="carousel-caption">Terrazas privadas</span>
+          </button>
+        </li>
+        <li class="carousel-slide">
+          <button class="carousel-slide-btn" data-index="3" aria-label="Ver en grande: cabaña iluminada de noche">
+            <img
+              src="assets/img/cabana-noche.jpg"
+              srcset="assets/img/cabana-noche-480w.jpg 480w, assets/img/cabana-noche-800w.jpg 800w, assets/img/cabana-noche.jpg 1179w"
+              sizes="(min-width: 1024px) 30vw, (min-width: 700px) 45vw, 82vw"
+              alt="Cabaña alpina iluminada de noche" loading="lazy" width="1179" height="866">
+            <span class="carousel-caption">Terrazas iluminadas</span>
+          </button>
+        </li>
+        <li class="carousel-slide">
+          <button class="carousel-slide-btn" data-index="4" aria-label="Ver en grande: área de fogata y jardines">
+            <img
+              src="assets/img/area-fogata-jardines.jpg"
+              srcset="assets/img/area-fogata-jardines-480w.jpg 480w, assets/img/area-fogata-jardines-800w.jpg 800w, assets/img/area-fogata-jardines.jpg 1179w"
+              sizes="(min-width: 1024px) 30vw, (min-width: 700px) 45vw, 82vw"
+              alt="Área de fogata y jardines de Los Álamos de noche" loading="lazy" width="1179" height="937">
+            <span class="carousel-caption">Fogatero y jardines</span>
+          </button>
+        </li>
+        <li class="carousel-slide">
+          <button class="carousel-slide-btn" data-index="5" aria-label="Ver en grande: fila de cabañas iluminadas">
+            <img
+              src="assets/img/fogata-noche.jpg"
+              srcset="assets/img/fogata-noche-480w.jpg 480w, assets/img/fogata-noche-800w.jpg 800w, assets/img/fogata-noche.jpg 1179w"
+              sizes="(min-width: 1024px) 30vw, (min-width: 700px) 45vw, 82vw"
+              alt="Fila de cabañas alpinas de Los Álamos iluminadas de noche" loading="lazy" width="1179" height="855">
+            <span class="carousel-caption">Nuestras 13 cabañas</span>
+          </button>
+        </li>
+        <li class="carousel-slide">
+          <button class="carousel-slide-btn" data-index="6" aria-label="Ver en grande: tabla de quesos y fruta en el restaurante-bar">
+            <img
+              src="assets/img/tabla-experiencia.jpg"
+              srcset="assets/img/tabla-experiencia-480w.jpg 480w, assets/img/tabla-experiencia-800w.jpg 800w, assets/img/tabla-experiencia.jpg 979w"
+              sizes="(min-width: 1024px) 30vw, (min-width: 700px) 45vw, 82vw"
+              alt="Tabla de quesos y fruta servida en la terraza del restaurante-bar" loading="lazy" width="979" height="1280">
+            <span class="carousel-caption">Restaurante &amp; bar</span>
+          </button>
+        </li>
+        <li class="carousel-slide">
+          <button class="carousel-slide-btn" data-index="7" aria-label="Ver en grande: familia conviviendo junto a la fogata">
+            <img
+              src="assets/img/familia-fogata.jpg"
+              srcset="assets/img/familia-fogata-480w.jpg 480w, assets/img/familia-fogata-800w.jpg 800w, assets/img/familia-fogata.jpg 1179w"
+              sizes="(min-width: 1024px) 30vw, (min-width: 700px) 45vw, 82vw"
+              alt="Familia con su mascota conviviendo junto a la fogata al atardecer" loading="lazy" width="1179" height="614">
+            <span class="carousel-caption">Momentos en familia</span>
+          </button>
+        </li>
+      </ul>
+
+      <button class="carousel-arrow carousel-next" id="galleryNext" aria-label="Siguiente foto" aria-controls="galleryTrack">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+
+    <div class="container">
+      <div class="carousel-dots" id="galleryDots" role="tablist" aria-label="Ir a una foto específica"></div>
+    </div>
   </section>
+
+  <!-- Lightbox: opens on tap/click over any gallery photo -->
+  <div class="lightbox" id="lightbox" data-open="false" role="dialog" aria-modal="true" aria-label="Foto ampliada de la galería">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar foto ampliada">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="Foto anterior">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-arrow lightbox-next" id="lightboxNext" aria-label="Foto siguiente">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <p class="lightbox-counter" id="lightboxCounter" aria-live="polite"></p>
+  </div>
 
   <!-- 9. TESTIMONIOS -->
   <section class="section-alt" id="testimonios">
@@ -354,22 +442,40 @@
         <p class="kicker">Huéspedes</p>
         <h2>Lo que se vive en Los Álamos</h2>
       </div>
-      <!-- MOCK: testimonios de ejemplo — sustituir por reseñas reales del cliente; no se reproducen reseñas reales de Google/Facebook. -->
+      <!-- MOCK: testimonios y nombres de ejemplo — sustituir por reseñas reales del cliente; no se reproducen reseñas reales de Google/Facebook. -->
       <div class="testimonial-grid stagger">
         <blockquote class="testimonial-card reveal" style="--stagger-i:0">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 7h4v4a4 4 0 0 1-4 4v-2a2 2 0 0 0 2-2H7V7zm8 0h4v4a4 4 0 0 1-4 4v-2a2 2 0 0 0 2-2h-2V7z"/></svg>
+          <div class="stars" aria-label="Calificación: 5 de 5 estrellas">
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+          </div>
           <p>Llegamos justo al atardecer y la vista de las cabañas con la luna de fondo fue inolvidable.</p>
-          <cite>— Huésped</cite>
+          <cite>Sofía Ramírez</cite>
         </blockquote>
         <blockquote class="testimonial-card reveal" style="--stagger-i:1">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 7h4v4a4 4 0 0 1-4 4v-2a2 2 0 0 0 2-2H7V7zm8 0h4v4a4 4 0 0 1-4 4v-2a2 2 0 0 0 2-2h-2V7z"/></svg>
+          <div class="stars" aria-label="Calificación: 5 de 5 estrellas">
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+          </div>
           <p>Los niños no querían salir de la alberca y nosotros no queríamos dejar la fogata. Volveremos.</p>
-          <cite>— Huésped</cite>
+          <cite>Diego Hernández</cite>
         </blockquote>
         <blockquote class="testimonial-card reveal" style="--stagger-i:2">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 7h4v4a4 4 0 0 1-4 4v-2a2 2 0 0 0 2-2H7V7zm8 0h4v4a4 4 0 0 1-4 4v-2a2 2 0 0 0 2-2h-2V7z"/></svg>
+          <div class="stars" aria-label="Calificación: 4 de 5 estrellas">
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.7-4.3 4.1 1.1 5.9L10 14.8l-5.3 2.8 1.1-5.9L1.5 7.6l5.9-.7z"/></svg>
+          </div>
           <p>Una escapada corta que se sintió como salir completamente de la ciudad.</p>
-          <cite>— Huésped</cite>
+          <cite>Karla Torres</cite>
         </blockquote>
       </div>
     </div>
@@ -448,10 +554,12 @@
       </div>
       <div class="footer-col">
         <h3>Síguenos</h3>
-        <ul>
-          <li><a href="#" target="_blank" rel="noopener">Facebook: Los Álamos Cabañas &amp; Glamping</a></li>
-          <!-- MOCK: reemplazar "#" con la URL real de Facebook en cuanto se confirme. -->
-        </ul>
+        <!-- MOCK: reemplazar "#" con la URL real de Facebook en cuanto se confirme. -->
+        <div class="social-icons">
+          <a class="social-icon" href="#" target="_blank" rel="noopener" aria-label="Facebook de Los Álamos Cabañas &amp; Glamping">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.5H16l.5-3.5h-3V7.7c0-1 .3-1.7 1.7-1.7H16.6V2.8C16.3 2.8 15.3 2.7 14.2 2.7c-2.3 0-3.9 1.4-3.9 4V10H7.8v3.5h2.5V22h3.2z"/></svg>
+          </a>
+        </div>
       </div>
       <div class="footer-col">
         <h3>Enlaces</h3>
